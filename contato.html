@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal | Contato</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Sobre mim</a></li>
+                <li><a href="formacao.html">Formação</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" class="btn-theme">Modo Escuro</button>
+    </header>
+
+    <main class="page-container">
+        <h2>Formulário de Contato</h2>
+        <p class="intro-text">Utilize o formulário abaixo para enviar uma mensagem.</p>
+
+        <form id="contact-form" class="form-box">
+            <div class="input-group">
+                <label for="name">Nome Completo:</label>
+                <input type="text" id="name" name="name" placeholder="Digite seu nome">
+            </div>
+            <div class="input-group">
+                <label for="email">E-mail de Contato:</label>
+                <input type="text" id="email" name="email" placeholder="nome@dominio.com">
+            </div>
+            <div class="input-group">
+                <label for="message">Mensagem:</label>
+                <textarea id="message" name="message" rows="5" placeholder="Escreva sua mensagem aqui..."></textarea>
+            </div>
+            <button type="submit" class="btn-send">Enviar Mensagem</button>
+        </form>
+
+        <div id="form-feedback" class="feedback-box"></div>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
